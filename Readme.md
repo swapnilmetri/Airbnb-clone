@@ -1,0 +1,1 @@
+# This Airbnb clone is a full-stack application** built using MongoDB, Node.js, and Express, with both frontend and backend implementation. It includes features like user authentication, property listings, and bookings, following a clean and scalable architecture.
